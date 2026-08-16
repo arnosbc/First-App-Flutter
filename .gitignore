@@ -33,6 +33,11 @@ migrate_working_dir/
 /build/
 /coverage/
 
+# Generados por build_runner (freezed/json_serializable).
+# Quien clone debe correr: dart run build_runner build antes de flutter test.
+*.freezed.dart
+*.g.dart
+
 # Symbolication related
 app.*.symbols
 
