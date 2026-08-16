@@ -1,21 +1,29 @@
-# my_frist_app
+# App de tareas de estudio gamificada
 
-A new Flutter project.
+Aplicación que convierte tus tareas de estudio en un juego: cada tarea
+completada entrega una recompensa (XP y monedas). Resuelve el problema real de
+olvidar pendientes y perder la constancia.
 
-## Getting Started
+## El dominio
 
-This project is a starting point for a Flutter application.
+- `Tarea` — entidad principal. Identidad: `id`.
+- `Reward` — objeto de valor: XP y monedas que se comparan por contenido.
+- `EstadoTarea` — sellada: Pendiente · EnProgreso · Completada · Cancelada.
 
-A few resources to get you started if this is your first Flutter project:
+Decisión: freezed para `==`, `hashCode`, `toString` y `copyWith`, pero
+`fromJson`/`toJson` escritos a mano con `CampoInvalido`, porque el generador
+perdería el mensaje que dice el campo exacto del error.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Cómo correrlo
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Los archivos generados (`*.freezed.dart`) están en `.gitignore`, así que hay
+que generarlos antes de probar:
 
-## Flutter doctor screenshot
+    flutter pub get
+    dart run build_runner build
+    flutter test
+    flutter run
 
-![Flutter doctor screenshot](FlutterDoctor.png)
+## CI
+
+GitHub Actions corre formato, análisis y las 18 pruebas en cada push.
