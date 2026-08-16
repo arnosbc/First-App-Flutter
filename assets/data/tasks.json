@@ -1,0 +1,47 @@
+[
+  {
+    "id": "task-001",
+    "titulo": "Terminar sección de React sobre hooks",
+    "descripcion": "Completar las lecciones sobre useEffect y useRef y realizar los ejercicios prácticos.",
+    "creadoEn": "2026-08-12T19:30:00Z",
+    "fechaLimite": "2026-08-16T04:00:00Z",
+    "recompensa": {
+      "xp": 100,
+      "monedas": 20
+    },
+    "estado": {
+      "tipo": "completada",
+      "completadaEn": "2026-08-14T02:15:00Z"
+    }
+  },
+  {
+    "id": "task-002",
+    "titulo": "Estudiar fundamentos de Flutter",
+    "creadoEn": "2026-08-15T00:20:00Z",
+    "fechaLimite": "2026-08-18T04:00:00Z",
+    "recompensa": {
+      "xp": 80,
+      "monedas": 15
+    },
+    "estado": {
+      "tipo": "en_progreso",
+      "iniciadaEn": "2026-08-15T01:30:00Z"
+    }
+  },
+  {
+    "id": "task-003",
+    "titulo": "Crear resumen de fundamentos de bases de datos",
+    "descripcion": "Repasar claves primarias, claves foráneas y relaciones entre tablas.",
+    "creadoEn": "2026-08-10T21:00:00Z",
+    "fechaLimite": "2026-08-13T04:00:00Z",
+    "recompensa": {
+      "xp": 60,
+      "monedas": 10
+    },
+    "estado": {
+      "tipo": "cancelada",
+      "canceladaEn": "2026-08-14T23:40:00Z",
+      "motivo": "La tarea fue reemplazada por una actividad de la universidad."
+    }
+  }
+]
